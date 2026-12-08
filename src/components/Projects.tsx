@@ -84,7 +84,7 @@ function FeaturedProject({ project }: { project: Project }) {
           </div>
           <span className="font-mono text-xs text-muted">{project.year}</span>
         </div>
-        <p className="mt-3 max-w-[60ch] text-sm leading-relaxed text-muted">
+        <p className="mt-3 max-w-[60ch] text-sm leading-relaxed text-muted hyphens-none">
           {project.summary[locale]}
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
@@ -193,7 +193,7 @@ export function Projects() {
                 className="grid gap-4 border-t border-line py-8 md:grid-cols-[minmax(0,220px)_1fr_auto] md:items-center"
               >
                 <h3 className="text-xl font-medium tracking-tight">{project.name}</h3>
-                <p className="max-w-[58ch] text-sm leading-relaxed text-muted">{project.summary[locale]}</p>
+                <p className="max-w-[58ch] text-sm leading-relaxed text-muted hyphens-none">{project.summary[locale]}</p>
                 <ProjectLinks project={project} />
               </article>
             ))}
