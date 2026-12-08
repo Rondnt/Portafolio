@@ -142,7 +142,7 @@ export const projects: Project[] = [
     name: 'AVERO Labs',
     year: '2026',
     summary: {
-      es: 'AVERO Apps es una plataforma web corporativa diseñada para presentar servicios de desarrollo de software a medida y aplicaciones móviles multiplataforma, destacando soluciones tecnológicas orientadas a la eficiencia operativa y el crecimiento empresarial.',
+      es: 'Sitio web corporativo de AVERO, empresa de desarrollo de software a medida y aplicaciones móviles orientada a impulsar la eficiencia operativa y el crecimiento digital de negocios.',
       en: 'Bilingual landing page for AVERO Labs, generated as a static site from a single JSON file so it can be reused for other brands.',
     },
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Zod', 'Docker'],
