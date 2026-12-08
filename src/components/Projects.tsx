@@ -167,7 +167,7 @@ export function Projects() {
             {t.projectsTitle}
           </h2>
           <p
-            className="fade-in mt-3 max-w-[52ch] text-muted"
+            className="fade-in mt-3 text-muted"
             style={{ animationDelay: `${headerDelay + DESCRIPTION_AT}ms` }}
           >
             {t.projectsDescription}
